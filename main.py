@@ -4,8 +4,8 @@
 import os
 
 LINE = (
-    "Sorry — wrong 9 AM call. I introduced myself to six strangers, "
-    "took notes, and now owe Dave from Finance a Q3 update."
+    "Sorry — wrong 9 AM call. I introduced myself to six strangers "
+    "and somehow owe Dave from Finance a Q3 update."
 )
 
 

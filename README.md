@@ -4,9 +4,9 @@
 
 # Missed the 9 AM Call? Best One-Line Excuse Wins
 
-> Sorry — wrong 9 AM call. I introduced myself to six strangers, took notes, and now owe Dave from Finance a Q3 update.
+> Sorry — wrong 9 AM call. I introduced myself to six strangers and somehow owe Dave from Finance a Q3 update.
 
-**117 / 120 characters** — one line, UTF-8, no alarm clock, no traffic.
+**108 / 120 characters** — one line, UTF-8, no alarm clock, no traffic.
 
 ## What it does
 
@@ -15,8 +15,8 @@
 writable, then prints the line and its character count.
 
 The joke: the sender was awake, punctual, and present — just on the wrong
-call, where social cowardice escalated from introductions to note-taking
-to owing Dave from Finance a Q3 update. Believable, self-deprecating, and
+call, where social cowardice escalated from introductions to somehow
+owing Dave from Finance a Q3 update. Believable, self-deprecating, and
 specific enough to picture instantly.
 
 ## How to run
